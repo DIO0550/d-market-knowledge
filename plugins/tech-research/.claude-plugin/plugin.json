@@ -1,0 +1,9 @@
+{
+  "name": "tech-research",
+  "version": "1.0.0",
+  "description": "技術調査の新規作成および既存調査Markdownの高密度フォーマット整形を行うプラグイン。前置き・まとめの重複・一般論・過剰なコードを抑え、表・Mermaid図・最小具体例・脚注付き一次情報で1枚にまとめるtech-researchスキルを提供する。",
+  "author": {
+    "name": "DIO0550"
+  },
+  "skills": "./skills"
+}
